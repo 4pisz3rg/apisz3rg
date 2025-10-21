@@ -1,0 +1,172 @@
+{
+  "basics": {
+    "name": "Hafizuddin Adnan",
+    "label": "Network Engineer",
+    "picture": "https://image2url.com/images/1761041225850-8fe7f716-1c5a-48a8-a4a7-5148c68d1e95.jpg",
+    "email": "hafizuddinadnan66@gmail.com",
+    "phone": "(+60) 10-8825943",
+    "summary": "An intellectually curious and self-driven Network Engineer with hands-on experience in the operation division, responsible for real-time network monitoring, fault handling, and escalation procedures. Also experienced in the engineering division, contributing to network design, testing, and infrastructure deployment. Resourceful and proactive, with a strong commitment to continuous learning and staying up to date with evolving network technologies.",
+    "location": {
+      "address": "Setiawangsa",
+      "postalCode": "54200",
+      "city": "Kuala Lumpur",
+      "countryCode": "MY"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Hafizuddin Adnan",
+        "url": "https://www.linkedin.com/in/hafizuddin-adnan/"
+      }
+    ],
+    "image": "https://image2url.com/images/1761041225850-8fe7f716-1c5a-48a8-a4a7-5148c68d1e95.jpg"
+  },
+  "work": [
+    {
+      "company": "Orient Telecoms",
+      "position": "Network Engineer (Engineering Dept.)",
+      "startDate": "2024-07-01",
+      "endDate": "2025-08-01",
+      "summary": "Transitioned into the Network Engineering Division, taking on responsibilities in provisioning and engineering scope, resolving Level 2 issues, and focusing on Research and Development (R&D).",
+      "highlights": [
+        "Experienced in managing monitoring platforms including Nagios, CACTI, and PRTG — with responsibilities involving the addition, removal, and adjustment of sensors to align with network changes and operational requirements.",
+        "Provision Metro-E and internet services by configuring routers, switches, and CPEs based on service orders. Responsibilities include POP configuration, end-to-end service testing, site deployment coordination, and support for planned maintenance activities to ensure network readiness and service continuity.",
+        "Conduct site deployments at customer locations and data centers to support service enhancements and network optimization. Responsibilities include installing or upgrading equipment, validating connectivity, and ensuring compliance with design standards and operational objectives.",
+        "Collaborate with NOC, Field Tech, Service Delivery, Infrastructure and Operations to coordinate site readiness, deployment schedules, and successful service delivery.",
+        "Design, deploy, configure, and maintain GPON infrastructure for 200+ residential and business customers across Klang Valley, including OLT equipment (TP-Link DS-P7001, Softel OLT-G8V) and ONT/ONU devices for FTTH services.",
+        "Managed customer migrations to alternate NNI links, conducted network cleanup, and documented network diagrams for NOC use.",
+        "Researched and implemented TP-Link SD-WAN solutions to align with customer requirements, designing and configuring a hub-and-spoke topology (ER8411 hub, ER706-W spokes) with integrated 4G failover"
+      ],
+      "name": "Orient Telecoms",
+      "location": "Kuala Lumpur"
+    },
+    {
+      "company": "Orient Telecoms",
+      "position": "Network Engineer (NOC)",
+      "startDate": "2022-06-01",
+      "endDate": "2024-07-01",
+      "summary": "Started in the Network Operations Center (NOC), handling network monitoring, alarm management, and basic troubleshooting for Layer 1 and Layer 2 issues. Worked closely with field teams to resolve faults and maintain service stability.",
+      "highlights": [
+        "Resolved Layer 1 and Layer 2 network issues, including fiber cuts, OTDR testing, and signal degradation, ensuring minimal downtime and service disruption.",
+        "Monitored and maintained node connectivity across the Klang Valley region, working closely with the infrastructure team to ensure stable and efficient network performance.",
+        "Managed network alarms using tools such as Nagios, BTI proNX, PSM Client (BTI Lambda), ADVA FSP NMS, CACTI, PRTG to proactively detect and respond to faults.",
+        "Created, tracked, and resolved incident tickets via GLPI, ensuring timely escalation and resolution of network-related issues.",
+        "Handled customer interactions by including addressing service complaints, issuing proactive notifications, and coordinating planned maintenance communications."
+      ],
+      "name": "Orient Telecoms"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UniKL MIIT",
+      "area": "Networking System (Hons.)",
+      "studyType": "Bachelor Degree",
+      "startDate": "2018-11",
+      "endDate": "2022-04",
+      "gpa": "",
+      "courses": [],
+      "score": "3.51"
+    },
+    {
+      "institution": "UniKL MIIT",
+      "area": "Engineering Technology (Computer & Networking)",
+      "studyType": "Diploma",
+      "startDate": "2015-09",
+      "endDate": "2018-04",
+      "score": "3.44"
+    },
+    {
+      "institution": "MRSM Baling",
+      "studyType": "SPM",
+      "startDate": "2010-06",
+      "endDate": "2014-09",
+      "score": "5A 3B 1C"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Network Hardware",
+      "keywords": [
+        "Raisecom",
+        "BTI",
+        "ADVA",
+        "TP-Link",
+        "Juniper",
+        "Mikrotik",
+        "Softel",
+        "Teltonika"
+      ]
+    },
+    {
+      "name": "Network Monitoring Tool",
+      "keywords": [
+        "Nagios",
+        "GLPI",
+        "XCP-NG",
+        "Adva FSP",
+        "Winbox",
+        "Omada",
+        "LibreNMS"
+      ]
+    },
+    {
+      "name": "Network Technologies",
+      "level": "",
+      "keywords": [
+        "VLAN",
+        "Routing & Switching",
+        "Metro-E",
+        "TCP/IP",
+        "Firewall",
+        "GPON",
+        "LAN/WAN",
+        "MPLS"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Bahasa Malaysia",
+      "fluency": "Native Speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent (Verbal and Writing)"
+    }
+  ],
+  "references": [
+    {
+      "name": "",
+      "reference": "(Will be provided upon request)"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "CCNP Security (CSCO14264146)",
+      "date": "2025-05",
+      "issuer": "Cisco",
+      "url": "https://www.credly.com/badges/4c622ad6-70e0-44fc-8dbc-61cd5555b978/public_url"
+    },
+    {
+      "name": "CCNA (CSCO14264146)",
+      "date": "2024-10",
+      "issuer": "Cisco",
+      "url": "https://www.credly.com/badges/80f9be62-3636-4cdd-a54b-ed9cc0533bf1/public_url"
+    },
+    {
+      "name": "Cisco Academy Certified Professional (CCNP 1-2)",
+      "date": "2022-04",
+      "issuer": "Cisco"
+    },
+    {
+      "name": "Cisco Academy Certified Network Associate (CCNA 1-4)",
+      "date": "2018-04",
+      "issuer": "Cisco"
+    },
+    {
+      "name": "Introduction to Cybersecurity",
+      "date": "2022-07",
+      "issuer": "Cisco"
+    }
+  ]
+}
